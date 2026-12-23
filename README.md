@@ -1,6 +1,6 @@
 # cuplog-site
 
-Cuplog（沖煮誌）上架用法務／支援靜態站。託管於 GitHub Pages。
+Cupjot（沖煮誌）上架用法務／支援靜態站。託管於 GitHub Pages。
 
 ## 公開網址
 

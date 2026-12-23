@@ -3,43 +3,214 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>隱私權政策｜Cuplog</title>
+  <title>隱私權政策｜Cupjot</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <main>
-    <h1>隱私權政策</h1>
-    <p class="muted">最後更新：2026-09-10</p>
-    <p>Cuplog（沖煮誌）是地端優先的個人咖啡手帳 App。本政策說明我們如何處理你的資料。</p>
-
-    <h2>資料存在哪裡</h2>
-    <ul>
-      <li>未登入、未開啟雲端同步時：沖煮、感受、庫存等資料只存在你手機上的本機資料庫（SQLite），不會上傳到我們的伺服器。</li>
-      <li>你主動登入並開啟同步後：你自己的沖煮、感受、庫存與帳號識別資訊，會傳送到我們使用的雲端服務（Firebase，可能位於境外），以便多裝置同步。</li>
-    </ul>
-
-    <h2>不上雲的內容</h2>
-    <ul>
-      <li>豆袋照片與 OCR 用的圖片：只在本機處理與保存，不上雲，也不會進雲端備份。換機或清除 App 資料後，這些圖可能無法還原。</li>
-    </ul>
-
-    <h2>語音輸入</h2>
-    <p>感受可用系統語音輸入。實際處理由裝置作業系統提供；在 iOS 上，語音內容可能依 Apple 的機制送往 Apple 處理。我們不會另外自建語音伺服器蒐集你的錄音。</p>
-
-    <h2>我們沒有做的事</h2>
-    <p>目前沒有使用分析或廣告追蹤。本政策不宣稱會蒐集「使用事件」做產品分析。若日後新增且需你同意，會先更新本政策。</p>
-
-    <h2>刪除雲端帳號</h2>
-    <p>你可以要求刪除雲端帳號與雲端複本。作法見 <a href="delete-account.html">刪除帳號說明</a>。刪除雲端帳號後，手機裡的本機手帳預設會留下。</p>
-
-    <h2>聯絡</h2>
-    <p>隱私相關問題請見 <a href="support.html">支援頁</a>。</p>
+<p class="muted"><a href="#en">English</a></p>
+<h1>隱私權政策</h1>
+<p>生效日：2026-12-23<br>營運者：廖奕銘<br>聯絡：<a href="mailto:cuplog.support@gmail.com">cuplog.support@gmail.com</a></p>
+<p>Cupjot（沖煮誌）是個人咖啡手帳。這份政策說明 App 會處理哪些資料、送到哪裡，以及你可以怎麼做。</p>
+<h2>沒有登入時</h2>
+<p>沖煮、感受、豆子、豆袋、店家等紀錄只存在你的裝置上，我們拿不到。App 沒有廣告，也不做跨 App 追蹤。</p>
+<h2>登入並使用雲端同步時</h2>
+<p>雲端同步是選用功能，屬於 Cupjot Pro。你登入後，我們會處理：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>資料</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>登入服務（Apple 或 Google）提供的帳號識別碼、電子郵件，以及它提供的姓名</td>
+<td>建立帳號、讓你辨認登入的是哪個帳號</td>
+</tr>
+<tr>
+<td>你的沖煮、感受、豆子、豆袋、器材、店家與進度紀錄</td>
+<td>在你的裝置之間同步</td>
+</tr>
+<tr>
+<td>Pro 購買狀態</td>
+<td>確認能不能使用同步</td>
+</tr>
+</tbody></table></div>
+<p>使用 Apple 登入時，你可以選擇隱藏電子郵件。</p>
+<p>這些資料存放在 Google Firebase，伺服器可能位於台灣以外。連線以 HTTPS 加密，存取規則只允許你自己的帳號讀寫自己的紀錄。</p>
+<h2>購買 Cupjot Pro 時</h2>
+<p>付款由 Apple（或 Google Play）處理，我們不會拿到你的卡號。我們使用 RevenueCat 確認購買與訂閱狀態，它會收到購買紀錄和一組識別碼。沒有登入時，這組識別碼是隨機產生的；登入後，則是你的 Cupjot 帳號識別碼。</p>
+<h2>裝置權限</h2>
+<p>權限都可以拒絕，記帳不受影響。</p>
+<ul>
+<li><strong>相機、照片</strong>：拍下或選取豆袋照片來讀文字。辨識在裝置上進行，照片不會上傳，也不會進備份或同步。</li>
+<li><strong>麥克風、語音辨識</strong>：用說的寫感受。語音由裝置系統的辨識服務處理，在 iOS 上可能傳給 Apple。我們不會收到錄音。</li>
+<li><strong>藍牙</strong>：連接咖啡秤。量測資料存在你的紀錄裡。</li>
+<li><strong>位置（使用期間）</strong>：你選擇依距離排序店家時使用。目前位置只在當次使用，不會儲存，也不會傳到我們的伺服器。</li>
+<li><strong>搜尋店家</strong>：搜尋文字，以及你允許時的目前位置，在 iOS 上會傳給 Apple 地圖，在 Android 上會傳給 Photon（komoot 提供的 OpenStreetMap 搜尋服務）。</li>
+</ul>
+<h2>第三方服務</h2>
+<p>這些服務依自己的隱私權政策處理資料。它們可能收到裝置型號、系統版本、App 版本、IP 位址、安裝識別碼、效能與錯誤資訊，用來提供服務、防止濫用和診斷問題。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>服務</th>
+<th>用在哪裡</th>
+<th>政策</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Google Firebase（登入、資料庫、函式、App Check）與 reCAPTCHA</td>
+<td>登入、同步、防止濫用</td>
+<td><a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></td>
+</tr>
+<tr>
+<td>Google 登入</td>
+<td>你選擇用 Google 登入時</td>
+<td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td>
+</tr>
+<tr>
+<td>Google ML Kit</td>
+<td>在裝置上辨識豆袋文字。圖片與文字不會送給 Google，但會送出使用與效能資訊</td>
+<td><a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a></td>
+</tr>
+<tr>
+<td>Apple（登入、地圖、語音辨識、App Store）</td>
+<td>對應的功能</td>
+<td><a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></td>
+</tr>
+<tr>
+<td>RevenueCat</td>
+<td>購買與訂閱狀態</td>
+<td><a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></td>
+</tr>
+</tbody></table></div>
+<p>我們不販售你的資料，也不會提供給廣告商。</p>
+<h2>保存多久</h2>
+<ul>
+<li>裝置上的紀錄：直到你移除 App。</li>
+<li>雲端帳號與同步紀錄：直到你刪除帳號。</li>
+<li>在 App 內刪除的紀錄：會標記為已刪除並隱藏，讓其他裝置也跟著刪除。內容會留到你移除 App；同步過的，雲端那份會留到你刪除帳號。</li>
+<li>購買紀錄：Apple、Google 與 RevenueCat 依各自的規定保存。我們的伺服器會留下訂閱事件的處理紀錄（事件編號、類型、時間、帳號識別碼），用來避免重複處理和查帳。刪除帳號後，這些紀錄不再對應到任何帳號資料。</li>
+</ul>
+<h2>你的權利</h2>
+<p>你可以隨時：</p>
+<ul>
+<li>在 App 內查看、修改、匯出或刪除自己的紀錄。</li>
+<li>登出，或不使用同步。</li>
+<li>在「設定」刪除雲端帳號，見<a href="delete-account.html">刪除帳號說明</a>。</li>
+<li>來信要求查詢、取得複本、更正、停止使用或刪除你的個人資料。</li>
+</ul>
+<p>不提供帳號資料時，無法使用雲端同步，其他功能不受影響。</p>
+<h2>兒童</h2>
+<p>Cupjot 不是為兒童設計的服務。如果你發現未滿 13 歲的兒童在沒有監護人同意下建立了帳號，請來信，我們會刪除。</p>
+<h2>變更</h2>
+<p>政策有重大變更時，我們會更新這一頁與生效日，並在 App 或 App Store 的更新說明中告知。</p>
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p>Effective: 2026-12-23<br>Operator: 廖奕銘<br>Contact: <a href="mailto:cuplog.support@gmail.com">cuplog.support@gmail.com</a></p>
+<p>Cupjot (沖煮誌) is a personal coffee journal. This policy explains what data the app handles, where it goes, and what you can do about it.</p>
+<h2>When you are not signed in</h2>
+<p>Your brews, tasting notes, beans, bags and cafes are stored only on your device. We cannot see them. The app has no ads and does not track you across apps.</p>
+<h2>When you sign in and use cloud sync</h2>
+<p>Cloud sync is optional and part of Cupjot Pro. After you sign in, we handle:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The account ID, email address and any name provided by your sign-in service (Apple or Google)</td>
+<td>Create your account and show you which one is signed in</td>
+</tr>
+<tr>
+<td>Your brews, tasting notes, beans, bags, gear, cafes and progress</td>
+<td>Sync them between your devices</td>
+</tr>
+<tr>
+<td>Your Pro purchase status</td>
+<td>Check whether sync is available</td>
+</tr>
+</tbody></table></div>
+<p>With Sign in with Apple, you can choose to hide your email address.</p>
+<p>This data is stored with Google Firebase, on servers that may be outside your country. Connections are encrypted with HTTPS, and access rules let only your own account read or write your journal.</p>
+<h2>When you buy Cupjot Pro</h2>
+<p>Apple (or Google Play) handles the payment. We never receive your card number. We use RevenueCat to confirm purchases and subscriptions. It receives your purchase history and an identifier: a random one if you are not signed in, or your Cupjot account ID if you are.</p>
+<h2>Device permissions</h2>
+<p>You can decline any of these and still keep your journal.</p>
+<ul>
+<li><strong>Camera and photos</strong>: read text from a photo of a coffee bag. Recognition runs on your device. Photos are not uploaded, backed up or synced.</li>
+<li><strong>Microphone and speech recognition</strong>: dictate a tasting note. Your device&#39;s speech service processes the audio, and on iOS it may be sent to Apple. We do not receive recordings.</li>
+<li><strong>Bluetooth</strong>: connect a coffee scale. Measurements are saved in your journal.</li>
+<li><strong>Location (while in use)</strong>: used when you choose to sort cafes by distance. Your current location is used at that moment only. It is not stored or sent to our servers.</li>
+<li><strong>Cafe search</strong>: your search text and, if you allow it, your current location are sent to Apple Maps on iOS, or to Photon (an OpenStreetMap search service run by komoot) on Android.</li>
+</ul>
+<h2>Third-party services</h2>
+<p>These services handle data under their own privacy policies. They may receive your device model, system version, app version, IP address, installation identifiers, and performance and error information, in order to provide the service, prevent abuse and diagnose problems.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Used for</th>
+<th>Policy</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Google Firebase (sign-in, database, functions, App Check) and reCAPTCHA</td>
+<td>Sign-in, sync, abuse prevention</td>
+<td><a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></td>
+</tr>
+<tr>
+<td>Google Sign-In</td>
+<td>When you choose to sign in with Google</td>
+<td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td>
+</tr>
+<tr>
+<td>Google ML Kit</td>
+<td>Reading coffee bag text on your device. Images and text are not sent to Google, but usage and performance information is</td>
+<td><a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a></td>
+</tr>
+<tr>
+<td>Apple (sign-in, Maps, speech recognition, App Store)</td>
+<td>The matching features</td>
+<td><a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></td>
+</tr>
+<tr>
+<td>RevenueCat</td>
+<td>Purchase and subscription status</td>
+<td><a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></td>
+</tr>
+</tbody></table></div>
+<p>We do not sell your data or share it with advertisers.</p>
+<h2>How long data is kept</h2>
+<ul>
+<li>On your device: until you remove the app.</li>
+<li>Cloud account and synced journal: until you delete your account.</li>
+<li>Entries you delete in the app: they are marked as deleted and hidden, so that your other devices delete them too. Their content stays on the device until you remove the app and, if it was synced, in the cloud until you delete your account.</li>
+<li>Purchase records: Apple, Google and RevenueCat keep them under their own rules. Our server keeps a log of processed subscription events (event ID, type, time and account ID) to avoid processing an event twice and to check billing questions. After you delete your account, these entries no longer match any account data.</li>
+</ul>
+<h2>Your choices</h2>
+<p>At any time you can:</p>
+<ul>
+<li>View, edit, export or delete your entries in the app.</li>
+<li>Sign out, or not use sync.</li>
+<li>Delete your cloud account in Settings. See <a href="delete-account.html">how to delete your account</a>.</li>
+<li>Email us to access, copy, correct, restrict or delete your personal data.</li>
+</ul>
+<p>Without account data we cannot provide cloud sync. Everything else keeps working.</p>
+<h2>Children</h2>
+<p>Cupjot is not designed for children. If you believe a child under 13 has created an account without a guardian&#39;s consent, email us and we will delete it.</p>
+<h2>Changes</h2>
+<p>If we make a significant change, we will update this page and its effective date, and mention it in the app or in the App Store release notes.</p>
+</section>
 
     <nav>
-      <a href="index.html">首頁</a>
-      <a href="terms.html">使用條款</a>
-      <a href="delete-account.html">刪帳說明</a>
-      <a href="support.html">支援</a>
+      <a href="index.html">首頁 Home</a>
+      <a href="terms.html">使用條款 Terms</a>
+      <a href="delete-account.html">刪帳說明 Delete account</a>
+      <a href="support.html">支援 Support</a>
     </nav>
   </main>
 </body>
