@@ -12,7 +12,7 @@ Cupjot（沖煮誌）上架用法務／支援靜態站。託管於 GitHub Pages�
 
 ## 支援信箱
 
-`cuplog.support@gmail.com`
+`cupjot@gmail.com`
 
 ## 對應 App
 
