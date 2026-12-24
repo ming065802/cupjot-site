@@ -10,10 +10,10 @@
   <main>
 <p class="muted"><a href="#en">English</a></p>
 <h1>隱私權政策</h1>
-<p>生效日：2026-12-23<br>營運者：廖奕銘<br>聯絡：<a href="mailto:cupjot@gmail.com">cupjot@gmail.com</a></p>
+<p>生效日：2026-12-24<br>營運者：廖奕銘<br>聯絡：<a href="mailto:cupjot@gmail.com">cupjot@gmail.com</a></p>
 <p>Cupjot（沖煮誌）是個人咖啡手帳。這份政策說明 App 會處理哪些資料、送到哪裡，以及你可以怎麼做。</p>
 <h2>沒有登入時</h2>
-<p>沖煮、感受、豆子、豆袋、店家等紀錄只存在你的裝置上，我們拿不到。App 沒有廣告，也不做跨 App 追蹤。</p>
+<p>沖煮、感受、豆子、豆袋、店家等紀錄只存在你的裝置上，我們拿不到。如果你開啟了 iCloud 或 Google 的裝置備份，紀錄也會存進你自己的備份。App 沒有廣告，也不做跨 App 追蹤。</p>
 <h2>登入並使用雲端同步時</h2>
 <p>雲端同步是選用功能，屬於 Cupjot Pro。你登入後，我們會處理：</p>
 <div class="table"><table>
@@ -37,17 +37,17 @@
 </tr>
 </tbody></table></div>
 <p>使用 Apple 登入時，你可以選擇隱藏電子郵件。</p>
-<p>這些資料存放在 Google Firebase，伺服器可能位於台灣以外。連線以 HTTPS 加密，存取規則只允許你自己的帳號讀寫自己的紀錄。</p>
+<p>同步的紀錄存放在 Google Firebase 位於台灣的資料中心。TestFlight 測試版連到另一個測試伺服器，資料存放在美國。帳號登入和 Pro 狀態確認由 Google 在美國的伺服器處理，所以帳號識別碼、電子郵件、姓名和購買狀態會傳到美國。連線以 HTTPS 加密，存取規則只允許你自己的帳號讀寫自己的紀錄。</p>
 <h2>購買 Cupjot Pro 時</h2>
-<p>付款由 Apple（或 Google Play）處理，我們不會拿到你的卡號。我們使用 RevenueCat 確認購買與訂閱狀態，它會收到購買紀錄和一組識別碼。沒有登入時，這組識別碼是隨機產生的；登入後，則是你的 Cupjot 帳號識別碼。</p>
+<p>付款由 Apple（或 Google Play）處理，我們不會拿到你的卡號。我們委託美國的 RevenueCat 確認購買與訂閱狀態，它會收到購買紀錄和一組識別碼。沒有登入時，這組識別碼是隨機產生的；登入後，則是你的 Cupjot 帳號識別碼。</p>
 <h2>裝置權限</h2>
 <p>權限都可以拒絕，記帳不受影響。</p>
 <ul>
-<li><strong>相機、照片</strong>：拍下或選取豆袋照片來讀文字。辨識在裝置上進行，照片不會上傳，也不會進備份或同步。</li>
+<li><strong>相機、照片</strong>：拍下或選取豆袋照片來讀文字。辨識在裝置上進行，照片不會上傳，也不會進雲端備份、匯出的備份檔或同步。</li>
 <li><strong>麥克風、語音辨識</strong>：用說的寫感受。語音由裝置系統的辨識服務處理，在 iOS 上可能傳給 Apple。我們不會收到錄音。</li>
 <li><strong>藍牙</strong>：連接咖啡秤。量測資料存在你的紀錄裡。</li>
-<li><strong>位置（使用期間）</strong>：你選擇依距離排序店家時使用。目前位置只在當次使用，不會儲存，也不會傳到我們的伺服器。</li>
-<li><strong>搜尋店家</strong>：搜尋文字，以及你允許時的目前位置，在 iOS 上會傳給 Apple 地圖，在 Android 上會傳給 Photon（komoot 提供的 OpenStreetMap 搜尋服務）。</li>
+<li><strong>位置（使用期間）</strong>：你選擇依距離排序店家時使用。目前位置只在當次使用，不會儲存，也不會傳到我們的伺服器。搜尋店家時會用到約略位置，見下一項。</li>
+<li><strong>搜尋店家</strong>：搜尋文字會傳給 Photon，這是德國公司 komoot 提供的 OpenStreetMap 搜尋服務。你允許使用位置時，也會傳送約略位置（精確到約 1 公里），讓附近的店排在前面。這些資料不含你的帳號，保存多久由 komoot 決定。</li>
 </ul>
 <h2>第三方服務</h2>
 <p>這些服務依自己的隱私權政策處理資料。它們可能收到裝置型號、系統版本、App 版本、IP 位址、安裝識別碼、效能與錯誤資訊，用來提供服務、防止濫用和診斷問題。</p>
@@ -75,7 +75,12 @@
 <td><a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a></td>
 </tr>
 <tr>
-<td>Apple（登入、地圖、語音辨識、App Store）</td>
+<td>Photon（komoot）</td>
+<td>搜尋店家</td>
+<td><a href="https://www.komoot.com/privacy">https://www.komoot.com/privacy</a></td>
+</tr>
+<tr>
+<td>Apple（登入、語音辨識、App Store）</td>
 <td>對應的功能</td>
 <td><a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></td>
 </tr>
@@ -91,7 +96,8 @@
 <li>裝置上的紀錄：直到你移除 App。</li>
 <li>雲端帳號與同步紀錄：直到你刪除帳號。</li>
 <li>在 App 內刪除的紀錄：會標記為已刪除並隱藏，讓其他裝置也跟著刪除。內容會留到你移除 App；同步過的，雲端那份會留到你刪除帳號。</li>
-<li>購買紀錄：Apple、Google 與 RevenueCat 依各自的規定保存。我們的伺服器會留下訂閱事件的處理紀錄（事件編號、類型、時間、帳號識別碼），用來避免重複處理和查帳。刪除帳號後，這些紀錄不再對應到任何帳號資料。</li>
+<li>購買紀錄：Apple 與 Google 依各自的規定保存。RevenueCat 上的紀錄會留到我們停止使用這項服務，或你來信要求刪除。</li>
+<li>訂閱事件的處理紀錄（事件編號、類型、時間、帳號識別碼）：180 天，用來避免重複處理和查帳。刪除帳號後，這些紀錄不再對應到任何帳號資料。</li>
 </ul>
 <h2>你的權利</h2>
 <p>你可以隨時：</p>
@@ -99,7 +105,7 @@
 <li>在 App 內查看、修改、匯出或刪除自己的紀錄。</li>
 <li>登出，或不使用同步。</li>
 <li>在「設定」刪除雲端帳號，見<a href="delete-account.html">刪除帳號說明</a>。</li>
-<li>來信要求查詢、取得複本、更正、停止使用或刪除你的個人資料。</li>
+<li>來信要求查詢、取得複本、更正、停止使用或刪除你的個人資料。查詢和複本會在 15 天內回覆，其他要求會在 30 天內回覆。</li>
 </ul>
 <p>不提供帳號資料時，無法使用雲端同步，其他功能不受影響。</p>
 <h2>兒童</h2>
@@ -108,10 +114,10 @@
 <p>政策有重大變更時，我們會更新這一頁與生效日，並在 App 或 App Store 的更新說明中告知。</p>
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p>Effective: 2026-12-23<br>Operator: 廖奕銘<br>Contact: <a href="mailto:cupjot@gmail.com">cupjot@gmail.com</a></p>
+<p>Effective: 2026-12-24<br>Operator: 廖奕銘<br>Contact: <a href="mailto:cupjot@gmail.com">cupjot@gmail.com</a></p>
 <p>Cupjot (沖煮誌) is a personal coffee journal. This policy explains what data the app handles, where it goes, and what you can do about it.</p>
 <h2>When you are not signed in</h2>
-<p>Your brews, tasting notes, beans, bags and cafes are stored only on your device. We cannot see them. The app has no ads and does not track you across apps.</p>
+<p>Your brews, tasting notes, beans, bags and cafes are stored only on your device. We cannot see them. If you use iCloud or Google device backup, they are also saved in your own backup. The app has no ads and does not track you across apps.</p>
 <h2>When you sign in and use cloud sync</h2>
 <p>Cloud sync is optional and part of Cupjot Pro. After you sign in, we handle:</p>
 <div class="table"><table>
@@ -135,17 +141,17 @@
 </tr>
 </tbody></table></div>
 <p>With Sign in with Apple, you can choose to hide your email address.</p>
-<p>This data is stored with Google Firebase, on servers that may be outside your country. Connections are encrypted with HTTPS, and access rules let only your own account read or write your journal.</p>
+<p>Your synced journal is stored with Google Firebase in a data center in Taiwan. TestFlight versions use a separate test server, which stores data in the United States. Sign-in and Pro status checks are handled by Google servers in the United States, so your account ID, email address, name and purchase status are sent there. Connections are encrypted with HTTPS, and access rules let only your own account read or write your journal.</p>
 <h2>When you buy Cupjot Pro</h2>
-<p>Apple (or Google Play) handles the payment. We never receive your card number. We use RevenueCat to confirm purchases and subscriptions. It receives your purchase history and an identifier: a random one if you are not signed in, or your Cupjot account ID if you are.</p>
+<p>Apple (or Google Play) handles the payment. We never receive your card number. We use RevenueCat, a company in the United States, to confirm purchases and subscriptions on our behalf. It receives your purchase history and an identifier: a random one if you are not signed in, or your Cupjot account ID if you are.</p>
 <h2>Device permissions</h2>
 <p>You can decline any of these and still keep your journal.</p>
 <ul>
-<li><strong>Camera and photos</strong>: read text from a photo of a coffee bag. Recognition runs on your device. Photos are not uploaded, backed up or synced.</li>
+<li><strong>Camera and photos</strong>: read text from a photo of a coffee bag. Recognition runs on your device. Photos are not uploaded or synced, and are not included in cloud backups or exported backup files.</li>
 <li><strong>Microphone and speech recognition</strong>: dictate a tasting note. Your device&#39;s speech service processes the audio, and on iOS it may be sent to Apple. We do not receive recordings.</li>
 <li><strong>Bluetooth</strong>: connect a coffee scale. Measurements are saved in your journal.</li>
-<li><strong>Location (while in use)</strong>: used when you choose to sort cafes by distance. Your current location is used at that moment only. It is not stored or sent to our servers.</li>
-<li><strong>Cafe search</strong>: your search text and, if you allow it, your current location are sent to Apple Maps on iOS, or to Photon (an OpenStreetMap search service run by komoot) on Android.</li>
+<li><strong>Location (while in use)</strong>: used when you choose to sort cafes by distance. Your current location is used at that moment only. It is not stored or sent to our servers. Cafe search uses your approximate location, as described below.</li>
+<li><strong>Cafe search</strong>: your search text is sent to Photon, an OpenStreetMap search service run by the German company komoot. If you allow location access, your approximate location (to about 1 km) is also sent so that nearby cafes appear first. Your account is not included. komoot decides how long it keeps this data.</li>
 </ul>
 <h2>Third-party services</h2>
 <p>These services handle data under their own privacy policies. They may receive your device model, system version, app version, IP address, installation identifiers, and performance and error information, in order to provide the service, prevent abuse and diagnose problems.</p>
@@ -173,7 +179,12 @@
 <td><a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a></td>
 </tr>
 <tr>
-<td>Apple (sign-in, Maps, speech recognition, App Store)</td>
+<td>Photon (komoot)</td>
+<td>Cafe search</td>
+<td><a href="https://www.komoot.com/privacy">https://www.komoot.com/privacy</a></td>
+</tr>
+<tr>
+<td>Apple (sign-in, speech recognition, App Store)</td>
 <td>The matching features</td>
 <td><a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></td>
 </tr>
@@ -189,7 +200,8 @@
 <li>On your device: until you remove the app.</li>
 <li>Cloud account and synced journal: until you delete your account.</li>
 <li>Entries you delete in the app: they are marked as deleted and hidden, so that your other devices delete them too. Their content stays on the device until you remove the app and, if it was synced, in the cloud until you delete your account.</li>
-<li>Purchase records: Apple, Google and RevenueCat keep them under their own rules. Our server keeps a log of processed subscription events (event ID, type, time and account ID) to avoid processing an event twice and to check billing questions. After you delete your account, these entries no longer match any account data.</li>
+<li>Purchase records: Apple and Google keep them under their own rules. Records at RevenueCat are kept until we stop using the service or you email us to delete them.</li>
+<li>Log of processed subscription events (event ID, type, time and account ID): 180 days, to avoid processing an event twice and to check billing questions. After you delete your account, these entries no longer match any account data.</li>
 </ul>
 <h2>Your choices</h2>
 <p>At any time you can:</p>
@@ -197,7 +209,7 @@
 <li>View, edit, export or delete your entries in the app.</li>
 <li>Sign out, or not use sync.</li>
 <li>Delete your cloud account in Settings. See <a href="delete-account.html">how to delete your account</a>.</li>
-<li>Email us to access, copy, correct, restrict or delete your personal data.</li>
+<li>Email us to access, copy, correct, restrict or delete your personal data. We reply to access and copy requests within 15 days, and to other requests within 30 days.</li>
 </ul>
 <p>Without account data we cannot provide cloud sync. Everything else keeps working.</p>
 <h2>Children</h2>
